@@ -29,13 +29,24 @@ Import video and sound.
 What is the platform of choice for display? 
 There are two parts including the show part and the experience part. 
 One is on the laptop’s screen from Processing and the other is projected on the wall.
-One viewer could operate the project using the laptop and the other viewers could stand in front of the wall and appreciate the project. 
+One viewer could operate the project using the laptop and the other viewers could stand in front of the wall and appreciate the project.
+
+> ARE YOU GOING TO PRESENT YOUR SKETCH AS A WEBSITE? OR ON THE PROCESSING DISPLAY?
+> IF YOU'RE PRESENTING IT AS A WEBSITE, YOU NEED TO USE P5.JS, AND THIS SHOULD BE ADDED TO YOUR LIST OF SKILLS AND TECHNIQUES.
 
 skills and techniques that I need to research and learn: 
 How to connect the processing and Kinect. (especially how to add depth and how to modify.) 
 How to record the capture stream.
 How to combine the capture stream and text mosaic. 
 
+> FOR KINECT:
+
+> KINECT HACKING USING PROCESSING
+> http://ericmedine.com/tutorials/LECTURE_kinect_hacking.htm
+
+> KINECT LIBRARIES:
+> “OPEN KINECT FOR PROCESSING”
+> “KINECT V2 FOR PROCESSING”
 
 Calendar: 
 
