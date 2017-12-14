@@ -14,3 +14,16 @@ The classmates interacted with my project as expected and I was really happy abo
 
 5.Image documentation: 
 file:///Users/chenbilin/Desktop/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-12-13%20%E4%B8%8B%E5%8D%8810.50.04.png
+file:///Users/chenbilin/Desktop/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-12-13%20%E4%B8%8B%E5%8D%8810.51.28.png
+file:///Users/chenbilin/Desktop/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-12-13%20%E4%B8%8B%E5%8D%8810.51.36.png
+file:///Users/chenbilin/Desktop/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-12-13%20%E4%B8%8B%E5%8D%8810.51.14.png
+file:///Users/chenbilin/Desktop/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-12-13%20%E4%B8%8B%E5%8D%8810.51.42.png
+file:///Users/chenbilin/Desktop/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-12-13%20%E4%B8%8B%E5%8D%8810.51.52.png
+file:///Users/chenbilin/Desktop/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-12-13%20%E4%B8%8B%E5%8D%8810.52.01.png
+file:///Users/chenbilin/Desktop/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-12-13%20%E4%B8%8B%E5%8D%8810.52.13.png
+file:///Users/chenbilin/Desktop/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-12-13%20%E4%B8%8B%E5%8D%8810.52.22.png
+file:///Users/chenbilin/Desktop/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-12-13%20%E4%B8%8B%E5%8D%8810.52.30.png
+file:///Users/chenbilin/Desktop/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-12-13%20%E4%B8%8B%E5%8D%8810.53.31.png
+file:///Users/chenbilin/Desktop/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-12-13%20%E4%B8%8B%E5%8D%8810.53.41.png
+file:///Users/chenbilin/Desktop/%E5%B1%8F%E5%B9%95%E5%BF%AB%E7%85%A7%202017-12-13%20%E4%B8%8B%E5%8D%8810.52.53.png
+file:///Users/chenbilin/Desktop/WechatIMG87.jpeg
